@@ -40,6 +40,8 @@ serde_json = "1"
 egui = { version = "0.35", default-features = false }
 eframe = { version = "0.35", default-features = true }
 ureq = "2"
+image = { version = "0.25", default-features = false, features = ["png"] }
+fontdue = "0.9"
 
 [[example]]
 name = "headless_harness"
@@ -56,6 +58,10 @@ required-features = ["server", "plugin", "layout"]
 [[example]]
 name = "chrome_perf_probe"
 required-features = ["server"]
+
+[[example]]
+name = "export_docs_images"
+required-features = ["server", "layout"]
 
 [[test]]
 name = "chrome_perf_compat"

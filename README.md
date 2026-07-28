@@ -36,6 +36,34 @@ egui + taffy + Chrome Inspector  →  peegui
 
 ---
 
+## Screenshots
+
+Real images from this repo’s code paths  
+(**not** AI mockups):
+
+### Demo UI (taffy + paint)
+
+Produced by `examples/export_docs_images.rs`  
+using the same `layout_tree` + `resolve_visuals` as the live demo.
+
+![Demo UI](docs/screenshots/01-demo-ui.png)
+
+### Elements + computed styles
+
+Drawn from real CDP handlers:
+
+- `DOM.getDocument`
+- `CSS.getComputedStyleForNode`
+
+![Elements from CDP](docs/screenshots/02-elements-from-cdp.png)
+
+Regenerate:
+
+```sh
+cargo run --example export_docs_images --features "server,layout"
+```
+
+---
 
 ## 60-second try
 

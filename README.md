@@ -36,28 +36,6 @@ egui + taffy + Chrome Inspector  →  peegui
 
 ---
 
-## Screenshots
-
-### Elements + Styles
-
-Live tree.  
-Edit `gap`, `padding`, `flex-direction`, colors.  
-Layout and paint update.
-
-![Elements and Styles](docs/screenshots/elements-styles.jpg)
-
-### Performance
-
-Measured host scopes only:
-
-- layout  
-- paint  
-- cdp.snapshot  
-- interact  
-
-![Performance](docs/screenshots/performance.jpg)
-
----
 
 ## 60-second try
 
